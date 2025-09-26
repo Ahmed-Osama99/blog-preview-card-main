@@ -13,8 +13,8 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [https://www.frontendmentor.io/solutions/mobile-first-solution-with-flex-and-grid-flexible-design-F2C7-kGPx6]
+- Live Site URL: [https://ahmed-osama99.github.io/blog-preview-card-main/]
 
 ## My process
 
