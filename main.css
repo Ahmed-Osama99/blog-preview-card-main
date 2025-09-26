@@ -1,0 +1,78 @@
+:root {
+  --yellow-color: hsl(47, 88%, 63%);
+  --white-color: hsl(0, 0%, 100%);
+  --light-grey: hsl(0, 0%, 42%);
+  --dark-grey: hsl(0, 0%, 7%);
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Figtree", sans-serif;
+  background-color: var(--yellow-color);
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  justify-content: center;
+}
+.container {
+  width: 320px;
+  background-color: var(--white-color);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid var(--dark-grey);
+  box-shadow: 5px 5px 0px 4px var(--dark-grey);
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.container > img {
+  width: 280px;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.container .category {
+  display: block;
+  background-color: var(--yellow-color);
+  width: fit-content;
+  padding: 5px 15px;
+  border-radius: 6px;
+  font-weight: bold;
+  margin: 20px 0 15px;
+  font-size: 14px;
+  color: var(--dark-grey);
+}
+.container .publish-date {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0 0 20px;
+  display: block;
+  color: var(--dark-grey);
+}
+.container .title {
+  margin: 20px auto;
+}
+.container .discription {
+  color: var(--light-grey);
+  font-size: 15px;
+  margin: 20px auto;
+}
+.container .blog {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.container .blog img {
+  width: 40px;
+}
+.container .blog .name {
+  color: var(--dark-grey);
+  font-weight: 800;
+  font-size: 15px;
+}
